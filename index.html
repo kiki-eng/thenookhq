@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Software Developer Bootcamp Nigeria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <header id="hero">
+    <div class="container">
+      <h1>Become a Software Developer in 6 Weeks — From Zero to Hero</h1>
+      <p>No coding experience? No problem. Learn to build and launch real websites step by step.</p>
+      <div class="cta-buttons">
+        <a href="#enroll" class="btn primary">Enroll Now</a>
+        <a href="#curriculum" class="btn secondary">View Curriculum</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- What You'll Learn -->
+  <section id="learn">
+    <div class="container">
+      <h2>What You'll Learn</h2>
+      <div class="learn-cards">
+        <div class="card"><i class="fa-brands fa-html5"></i><span>HTML5 & CSS3</span></div>
+        <div class="card"><i class="fa-solid fa-mobile-screen"></i><span>Responsive Design</span></div>
+        <div class="card"><i class="fa-brands fa-js"></i><span>JavaScript Basics</span></div>
+        <div class="card"><i class="fa-brands fa-git-alt"></i><span>Git & GitHub</span></div>
+        <div class="card"><i class="fa-solid fa-rocket"></i><span>Deploying with Netlify</span></div>
+        <div class="card"><i class="fa-solid fa-toolbox"></i><span>Programming Tools & Googling</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curriculum -->
+  <section id="curriculum">
+    <div class="container">
+      <h2>Course Curriculum</h2>
+      <ul class="curriculum-list">
+        <li><strong>Week 1:</strong> Intro to Software Dev, HTML Basics, VS Code setup</li>
+        <li><strong>Week 2:</strong> Semantic HTML, Forms, Basic CSS Styling</li>
+        <li><strong>Week 3:</strong> CSS Layout (Flexbox & Grid), Responsive Design</li>
+        <li><strong>Week 4:</strong> JavaScript – Variables, Functions, Events</li>
+        <li><strong>Week 5:</strong> DOM Manipulation & Form Validation</li>
+        <li><strong>Week 6:</strong> Git, GitHub, Netlify, Final Project Build & Deploy</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container">
+      <h2>What You’ll Get</h2>
+      <ul class="features-list">
+        <li><i class="fa-solid fa-check"></i> 3 Live Classes per Week</li>
+        <li><i class="fa-solid fa-check"></i> 3 Code Review Sessions per Week</li>
+        <li><i class="fa-solid fa-check"></i> Hands-on Projects</li>
+        <li><i class="fa-solid fa-check"></i> Final Project & GitHub Portfolio</li>
+        <li><i class="fa-solid fa-check"></i> Telegram Support Group</li>
+        <li><i class="fa-solid fa-check"></i> Certificate of Completion</li>
+        <li><i class="fa-solid fa-check"></i> Lifetime Access to Class Recordings</li>
+        <li><i class="fa-solid fa-check"></i> Beginner-Friendly Environment</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing">
+    <div class="container">
+      <h2>Pricing</h2>
+      <div class="pricing-boxes">
+        <div class="price-box highlight">
+          <div class="price-title"><i class="fa-solid fa-tag"></i> Early Bird Offer</div>
+          <div class="price">₦25,000</div>
+          <div class="price-note">Available until <span class="early-bird-date">[Insert Date]</span></div>
+        </div>
+        <div class="price-box">
+          <div class="price-title"><i class="fa-solid fa-briefcase"></i> Regular Price</div>
+          <div class="price">₦35,000</div>
+        </div>
+        <div class="price-box">
+          <div class="price-title"><i class="fa-solid fa-credit-card"></i> Installment Plan</div>
+          <div class="price">₦18,000 <span class="installment">x 2</span></div>
+        </div>
+      </div>
+      <a href="#enroll" class="btn primary">Enroll Now</a>
+    </div>
+  </section>
+
+  <!-- Enrollment Form -->
+  <section id="enroll">
+    <div class="container">
+      <h2>Enroll Now</h2>
+      <form id="enroll-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="whatsapp">WhatsApp Number</label>
+          <input type="tel" id="whatsapp" name="whatsapp" required>
+        </div>
+        <div class="form-group">
+          <label for="course">Course Option</label>
+          <input type="text" id="course" name="course" value="Software Developer Bootcamp" readonly>
+        </div>
+        <div class="form-group">
+          <label for="plan">Select Payment Plan</label>
+          <select id="plan" name="plan" required>
+            <option value="early-bird">Early Bird</option>
+            <option value="full">Full Price</option>
+            <option value="installment">Installment</option>
+          </select>
+        </div>
+        <button type="submit" class="btn primary pay-btn">Proceed to Payment</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Testimonial/Quote -->
+  <section id="testimonial">
+    <div class="container">
+      <blockquote>“I never believed I could learn code until I joined this bootcamp. Now I’ve built my own website!” <span>– Student</span></blockquote>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <h2>FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">Do I need a laptop?</button>
+          <div class="faq-answer">A laptop is highly recommended for the best learning experience, but you can follow along on a tablet or phone for some lessons.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can I join from my phone?</button>
+          <div class="faq-answer">Yes, you can join classes and access materials from your phone, but a laptop is best for coding practice.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What if I miss a class?</button>
+          <div class="faq-answer">All classes are recorded and you’ll have lifetime access to the recordings.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Will I get a certificate?</button>
+          <div class="faq-answer">Yes! You’ll receive a certificate of completion at the end of the bootcamp.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <footer id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <div class="contact-links">
+        <a href="https://wa.me/234XXXXXXXXXX" class="btn whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="mailto:hello@yourbootcamp.com" class="btn email"><i class="fa-solid fa-envelope"></i> Email</a>
+        <a href="https://instagram.com/yourbootcamp" class="btn instagram"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="https://t.me/yourbootcamp" class="btn telegram"><i class="fa-brands fa-telegram"></i> Telegram</a>
+      </div>
+      <p class="copyright">&copy; 2024 Software Developer Bootcamp Nigeria</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html> 

@@ -1,0 +1,67 @@
+// FAQ toggle
+const faqItems = document.querySelectorAll('.faq-item');
+faqItems.forEach(item => {
+  const question = item.querySelector('.faq-question');
+  question.addEventListener('click', () => {
+    item.classList.toggle('active');
+  });
+});
+
+// Enrollment form validation and backend integration
+const enrollForm = document.getElementById('enroll-form');
+enrollForm.addEventListener('submit', async function(e) {
+  e.preventDefault();
+  
+  // Simple validation
+  const name = enrollForm.name.value.trim();
+  const email = enrollForm.email.value.trim();
+  const whatsapp = enrollForm.whatsapp.value.trim();
+  const plan = enrollForm.plan.value;
+  
+  if (!name || !email || !whatsapp) {
+    alert('Please fill in all required fields.');
+    return;
+  }
+  
+  try {
+    // Show loading state
+    const submitBtn = enrollForm.querySelector('.pay-btn');
+    const originalText = submitBtn.textContent;
+    submitBtn.textContent = 'Processing...';
+    submitBtn.disabled = true;
+    
+    // Send enrollment data to backend
+    const response = await fetch('/api/enrollments', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        name,
+        email,
+        whatsapp,
+        course: 'Software Developer Bootcamp',
+        paymentPlan: plan
+      })
+    });
+    
+    if (response.ok) {
+      // Store enrollment data
+      const formData = { name, email, whatsapp, course: 'Software Developer Bootcamp', plan };
+      localStorage.setItem('enrollmentData', JSON.stringify(formData));
+      
+      // Redirect to Paystack payment page
+      window.location.href = 'https://paystack.shop/pay/e6dq5mn-rm';
+    } else {
+      throw new Error('Failed to create enrollment');
+    }
+  } catch (error) {
+    console.error('Enrollment error:', error);
+    alert('There was an error processing your enrollment. Please try again.');
+    
+    // Reset button
+    const submitBtn = enrollForm.querySelector('.pay-btn');
+    submitBtn.textContent = 'Proceed to Payment';
+    submitBtn.disabled = false;
+  }
+}); 
