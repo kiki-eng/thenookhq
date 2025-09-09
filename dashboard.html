@@ -46,16 +46,13 @@
     </section>
     <section class="card">
       <h2>Your Niche</h2>
-      <p id="niche">Not set yet. Go to Onboarding to select a niche.</p>
-      <a class="btn secondary" href="onboarding.html">Update Niche</a>
+      <p id="niche">You’ll pick a niche after completing the 6‑week starter program.</p>
+      <a class="btn secondary" href="curriculum.html">Explore Niches</a>
     </section>
   </main>
 
   <script>
-    const data = JSON.parse(localStorage.getItem('enrollmentData')||'{}');
-    if (data.plan) {
-      document.getElementById('niche').textContent = data.niche || 'Software Development';
-    }
+    // Placeholder: After starter program completion, promote to niche selection
   </script>
 </body>
 </html>
