@@ -20,7 +20,6 @@
         <li><a href="#learn">Learn</a></li>
         <li><a href="curriculum.html">Curriculum</a></li>
         <li><a href="#features">Features</a></li>
-        <li><a href="#pricing">Pricing</a></li>
         <li><a href="onboarding.html" class="btn primary">Join Free</a></li>
       </ul>
     </div>
@@ -33,7 +32,7 @@
           <h1>Become a Software Developer in 6 Weeks</h1>
           <p>No coding experience? No problem. Learn to build and launch real websites step by step.</p>
           <div class="cta-buttons">
-            <a href="#pricing" class="btn primary">Enroll Now</a>
+            <a href="onboarding.html" class="btn primary">Enroll Now</a>
             <a href="#curriculum" class="btn secondary">View Curriculum</a>
           </div>
         </div>
@@ -91,29 +90,7 @@
     </div>
   </section>
 
-  <!-- Pricing -->
-  <section id="pricing">
-    <div class="container">
-      <h2>Pricing</h2>
-      <div class="pricing-boxes">
-        <div class="price-box" data-plan="free" tabindex="0" role="button" aria-label="Join Free Starter">
-          <div class="price-title"><i class="fa-solid fa-gift"></i> Free Starter</div>
-          <div class="price">₦0</div>
-          <div class="price-note">Start with the basics, no payment required</div>
-        </div>
-        <div class="price-box highlight" data-plan="early-bird" tabindex="0" role="button" aria-label="Select Early Bird plan">
-          <div class="price-title"><i class="fa-solid fa-tag"></i> Early Bird Offer</div>
-          <div class="price">₦100,000</div>
-          <div class="price-note">Available until <span class="early-bird-date">[Insert Date]</span></div>
-        </div>
-        <div class="price-box" data-plan="full" tabindex="0" role="button" aria-label="Select Full Price plan">
-          <div class="price-title"><i class="fa-solid fa-briefcase"></i> Regular Price</div>
-          <div class="price">₦150,000</div>
-        </div>
-      </div>
-      <a href="#pricing" class="btn primary">Enroll Now</a>
-    </div>
-  </section>
+  
 
   <!-- Free Enrollment CTA (default) -->
   <section id="enroll">
@@ -124,49 +101,7 @@
     </div>
   </section>
 
-  <!-- Paid Enrollment Form -->
-  <section id="paid-enroll">
-    <div class="container">
-      <h2>Enroll (Paid)</h2>
-      <form id="enroll-form">
-        <div class="form-group">
-          <label for="name">Full Name</label>
-          <input type="text" id="name" name="name" required>
-        </div>
-        <div class="form-group">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-group">
-          <label for="phoneNumber">Phone Number</label>
-          <div class="phone-group">
-            <select id="countryCode" name="countryCode" required aria-label="Country code">
-              <option value="" disabled selected>Select code</option>
-              <option value="+1">+1 (US/Canada)</option>
-              <option value="+234">+234 (Nigeria)</option>
-              <option value="+233">+233 (Ghana)</option>
-              <option value="+254">+254 (Kenya)</option>
-              <option value="+27">+27 (South Africa)</option>
-            </select>
-            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Phone number" required>
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="course">Course Option</label>
-          <input type="text" id="course" name="course" value="Software Developer Bootcamp" readonly>
-        </div>
-        <div class="form-group">
-          <label for="plan">Select Payment Plan</label>
-          <select id="plan" name="plan" required>
-            <option value="early-bird">Early Bird</option>
-            <option value="full">Full Price</option>
-          </select>
-        </div>
-        <p class="form-note">You will pay <strong id="selected-amount">₦100,000</strong> based on the selected plan.</p>
-        <button type="submit" class="btn primary pay-btn">Proceed to Payment</button>
-      </form>
-    </div>
-  </section>
+  
 
   <!-- Testimonial/Quote -->
   <section id="testimonial">
