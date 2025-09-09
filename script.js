@@ -29,7 +29,9 @@ enrollForm.addEventListener('submit', async function(e) {
   // Simple validation
   const name = enrollForm.name.value.trim();
   const email = enrollForm.email.value.trim();
-  const whatsapp = enrollForm.whatsapp.value.trim();
+  const countryCode = (enrollForm.countryCode && enrollForm.countryCode.value) || '';
+  const phoneRaw = (enrollForm.phoneNumber && enrollForm.phoneNumber.value) || '';
+  const whatsapp = `${countryCode}${phoneRaw}`.replace(/\s+/g, '');
   const plan = enrollForm.plan.value; // now only 'early-bird' or 'full'
   
   if (!name || !email || !whatsapp) {
@@ -53,7 +55,7 @@ enrollForm.addEventListener('submit', async function(e) {
       body: JSON.stringify({
         name,
         email,
-        whatsapp,
+        phone: whatsapp,
         course: 'Software Developer Bootcamp',
         paymentPlan: plan
       })
