@@ -9,6 +9,20 @@ faqItems.forEach(item => {
 
 // Enrollment form validation and backend integration
 const enrollForm = document.getElementById('enroll-form');
+const planSelect = document.getElementById('plan');
+const selectedAmountEl = document.getElementById('selected-amount');
+
+// Update amount on plan change
+if (planSelect && selectedAmountEl) {
+  const amounts = { 'early-bird': 100000, 'full': 150000 };
+  const format = n => `₦${n.toLocaleString()}`;
+  const updateAmount = () => {
+    const plan = planSelect.value;
+    selectedAmountEl.textContent = format(amounts[plan] || 150000);
+  };
+  planSelect.addEventListener('change', updateAmount);
+  updateAmount();
+}
 enrollForm.addEventListener('submit', async function(e) {
   e.preventDefault();
   
@@ -16,7 +30,7 @@ enrollForm.addEventListener('submit', async function(e) {
   const name = enrollForm.name.value.trim();
   const email = enrollForm.email.value.trim();
   const whatsapp = enrollForm.whatsapp.value.trim();
-  const plan = enrollForm.plan.value;
+  const plan = enrollForm.plan.value; // now only 'early-bird' or 'full'
   
   if (!name || !email || !whatsapp) {
     alert('Please fill in all required fields.');

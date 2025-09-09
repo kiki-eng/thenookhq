@@ -24,7 +24,7 @@ const enrollmentSchema = new mongoose.Schema({
   },
   paymentPlan: {
     type: String,
-    enum: ['early-bird', 'full', 'installment'],
+    enum: ['early-bird', 'full'],
     required: true
   },
   paymentStatus: {
@@ -53,11 +53,10 @@ const enrollmentSchema = new mongoose.Schema({
 // Get amount based on payment plan
 enrollmentSchema.methods.getAmount = function() {
   const amounts = {
-    'early-bird': 25000,
-    'full': 35000,
-    'installment': 18000
+    'early-bird': 100000,
+    'full': 150000
   };
-  return amounts[this.paymentPlan] || 35000;
+  return amounts[this.paymentPlan] || 150000;
 };
 
 module.exports = mongoose.model('Enrollment', enrollmentSchema);

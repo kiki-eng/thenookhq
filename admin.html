@@ -10,15 +10,18 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     :root {
-      --navy: #0a2342;
-      --blue: #1877f2;
-      --light-blue: #eaf1fb;
-      --gray: #f5f6fa;
+      --navy: #111827;
+      --blue: #06b6d4;
+      --light-blue: #fff0f6;
+      --gray: #fff7e6;
       --white: #fff;
-      --text: #222;
-      --success: #25d366;
-      --warning: #ffa500;
-      --danger: #dc3545;
+      --text: #111827;
+      --accent: #e83e8c;
+      --yellow: #fbbf24;
+      --yellow-600: #f59e0b;
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --danger: #ef4444;
     }
     
     * {
@@ -41,8 +44,8 @@
     }
     
     .header {
-      background: var(--navy);
-      color: var(--white);
+      background: var(--gray);
+      color: var(--text);
       padding: 1rem 0;
       margin-bottom: 2rem;
     }
@@ -83,14 +86,14 @@
       background: var(--white);
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 2px 8px rgba(24,119,242,0.07);
+      box-shadow: 0 2px 8px rgba(17,24,39,0.06);
     }
     
     .table-header {
       background: var(--light-blue);
       padding: 1rem;
       font-weight: 600;
-      color: var(--navy);
+      color: var(--text);
     }
     
     table {
@@ -107,7 +110,7 @@
     th {
       background: var(--light-blue);
       font-weight: 600;
-      color: var(--navy);
+      color: var(--text);
     }
     
     .status {
@@ -133,8 +136,8 @@
     }
     
     .refresh-btn {
-      background: var(--accent);
-      color: var(--white);
+      background: var(--yellow);
+      color: var(--navy);
       border: none;
       padding: 0.7rem 1.5rem;
       border-radius: 8px;
@@ -144,7 +147,7 @@
     }
     
     .refresh-btn:hover {
-      background: #145bb5;
+      background: var(--yellow-600);
     }
     
     .loading {
@@ -310,4 +313,6 @@
   </script>
 </body>
 </html>
+
+
 

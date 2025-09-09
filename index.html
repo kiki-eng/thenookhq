@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Software Developer Bootcamp Nigeria</title>
+  <title>thenookhq</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
@@ -14,11 +14,18 @@
   <!-- Hero Section -->
   <header id="hero">
     <div class="container">
-      <h1>Become a Software Developer in 6 Weeks — From Zero to Hero</h1>
-      <p>No coding experience? No problem. Learn to build and launch real websites step by step.</p>
-      <div class="cta-buttons">
-        <a href="#enroll" class="btn primary">Enroll Now</a>
-        <a href="#curriculum" class="btn secondary">View Curriculum</a>
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h1>Become a Software Developer in 6 Weeks</h1>
+          <p>No coding experience? No problem. Learn to build and launch real websites step by step.</p>
+          <div class="cta-buttons">
+            <a href="#enroll" class="btn primary">Enroll Now</a>
+            <a href="#curriculum" class="btn secondary">View Curriculum</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop" alt="Happy learner coding on a laptop">
+        </div>
       </div>
     </div>
   </header>
@@ -75,18 +82,20 @@
     <div class="container">
       <h2>Pricing</h2>
       <div class="pricing-boxes">
+        <div class="price-box">
+          <div class="price-title"><i class="fa-solid fa-gift"></i> Free Starter</div>
+          <div class="price">₦0</div>
+          <div class="price-note">Start with the basics, no payment required</div>
+          <button type="button" class="btn secondary" id="start-free-btn">Start Free</button>
+        </div>
         <div class="price-box highlight">
           <div class="price-title"><i class="fa-solid fa-tag"></i> Early Bird Offer</div>
-          <div class="price">₦25,000</div>
+          <div class="price">₦100,000</div>
           <div class="price-note">Available until <span class="early-bird-date">[Insert Date]</span></div>
         </div>
         <div class="price-box">
           <div class="price-title"><i class="fa-solid fa-briefcase"></i> Regular Price</div>
-          <div class="price">₦35,000</div>
-        </div>
-        <div class="price-box">
-          <div class="price-title"><i class="fa-solid fa-credit-card"></i> Installment Plan</div>
-          <div class="price">₦18,000 <span class="installment">x 2</span></div>
+          <div class="price">₦150,000</div>
         </div>
       </div>
       <a href="#enroll" class="btn primary">Enroll Now</a>
@@ -119,9 +128,9 @@
           <select id="plan" name="plan" required>
             <option value="early-bird">Early Bird</option>
             <option value="full">Full Price</option>
-            <option value="installment">Installment</option>
           </select>
         </div>
+        <p class="form-note">You will pay <strong id="selected-amount">₦100,000</strong> based on the selected plan.</p>
         <button type="submit" class="btn primary pay-btn">Proceed to Payment</button>
       </form>
     </div>
@@ -172,6 +181,53 @@
       <p class="copyright">&copy; 2024 Software Developer Bootcamp Nigeria</p>
     </div>
   </footer>
+  
+  <!-- Free Starter Modal -->
+  <div id="free-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="free-modal-title">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close" id="free-modal-close">×</button>
+      <h2 id="free-modal-title">Free Starter Program</h2>
+      <p>Here’s what you’ll get for free:</p>
+      <ul class="modal-list">
+        <li>Intro to Software Development</li>
+        <li>HTML Basics</li>
+        <li>VS Code setup and workflow</li>
+        <li>Q&A on software engineering career paths</li>
+        <li>Basic JavaScript concepts overview</li>
+        <li>Beginner roadmap explanation</li>
+      </ul>
+
+      <h3>Quick Readiness Quiz</h3>
+      <form id="readiness-quiz">
+        <div class="quiz-q">
+          <label>1) HTML is used primarily for…</label>
+          <div>
+            <label><input type="radio" name="q1" value="a"> Styling pages</label><br>
+            <label><input type="radio" name="q1" value="b"> Structuring content</label><br>
+            <label><input type="radio" name="q1" value="c"> Running servers</label>
+          </div>
+        </div>
+        <div class="quiz-q">
+          <label>2) Which is a valid JavaScript variable declaration?</label>
+          <div>
+            <label><input type="radio" name="q2" value="a"> var name = 'Ada';</label><br>
+            <label><input type="radio" name="q2" value="b"> define name 'Ada'</label><br>
+            <label><input type="radio" name="q2" value="c"> make name 'Ada'</label>
+          </div>
+        </div>
+        <div class="quiz-q">
+          <label>3) Which tool do we use to write code locally?</label>
+          <div>
+            <label><input type="radio" name="q3" value="a"> VS Code</label><br>
+            <label><input type="radio" name="q3" value="b"> Photoshop</label><br>
+            <label><input type="radio" name="q3" value="c"> Excel</label>
+          </div>
+        </div>
+        <button type="submit" class="btn primary">Submit</button>
+      </form>
+      <div id="quiz-result" class="quiz-result" style="display:none;"></div>
+    </div>
+  </div>
   <script src="script.js"></script>
 </body>
 </html> 
