@@ -79,3 +79,29 @@ enrollForm.addEventListener('submit', async function(e) {
     submitBtn.disabled = false;
   }
 }); 
+
+// Pricing card click handlers
+document.querySelectorAll('.price-box').forEach(box => {
+  box.addEventListener('click', () => {
+    const plan = box.getAttribute('data-plan');
+    if (plan === 'free') {
+      window.location.href = 'onboarding.html';
+      return;
+    }
+    // For paid plans, set the select value and scroll to enroll
+    const planSelectEl = document.getElementById('plan');
+    if (planSelectEl) {
+      if (plan === 'early-bird') planSelectEl.value = 'early-bird';
+      if (plan === 'full') planSelectEl.value = 'full';
+      planSelectEl.dispatchEvent(new Event('change'));
+    }
+    const enrollSection = document.getElementById('enroll');
+    if (enrollSection) enrollSection.scrollIntoView({ behavior: 'smooth' });
+  });
+  box.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      box.click();
+    }
+  });
+});
