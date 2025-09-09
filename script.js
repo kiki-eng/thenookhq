@@ -23,7 +23,7 @@ if (planSelect && selectedAmountEl) {
   planSelect.addEventListener('change', updateAmount);
   updateAmount();
 }
-enrollForm.addEventListener('submit', async function(e) {
+if (enrollForm) enrollForm.addEventListener('submit', async function(e) {
   e.preventDefault();
   
   // Simple validation
