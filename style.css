@@ -40,6 +40,29 @@ body {
   color: var(--navy);
   text-decoration: none;
   font-size: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.site-nav .brand-mark {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: conic-gradient(from 180deg at 50% 50%, #06b6d4, #e83e8c, #fbbf24, #06b6d4);
+  box-shadow: 0 4px 12px rgba(17,24,39,0.12);
+}
+.site-nav .brand-name {
+  line-height: 1;
+  background: linear-gradient(90deg, #111827, #111827);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.site-nav .brand-name .accent {
+  background: linear-gradient(90deg, #e83e8c, #06b6d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 .site-nav .nav-links {
   list-style: none;
