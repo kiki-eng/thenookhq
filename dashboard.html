@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard – thenookhq</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="container">
+      <a href="index.html#hero" class="brand"><span class="brand-mark"></span><span class="brand-name">the<span class="accent">nook</span>hq</span></a>
+      <ul class="nav-links">
+        <li><a href="onboarding.html">Onboarding</a></li>
+        <li><a href="curriculum.html">Curriculum</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="mentors.html">Mentors</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Your Dashboard</h1>
+      <p>Track progress, view your roadmap, and access community links.</p>
+    </div>
+  </header>
+
+  <main class="container grid-2">
+    <section class="card">
+      <h2>Weekly Progress</h2>
+      <ul class="checklist">
+        <li><input type="checkbox"> Week 1 – HTML & Setup</li>
+        <li><input type="checkbox"> Week 2 – Semantic HTML & Forms</li>
+        <li><input type="checkbox"> Week 3 – CSS Layout</li>
+        <li><input type="checkbox"> Week 4 – JavaScript Basics</li>
+        <li><input type="checkbox"> Week 5 – DOM & Validation</li>
+        <li><input type="checkbox"> Week 6 – Git, GitHub & Deploy</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Your Niche</h2>
+      <p id="niche">Not set yet. Go to Onboarding to select a niche.</p>
+      <a class="btn secondary" href="onboarding.html">Update Niche</a>
+    </section>
+  </main>
+
+  <script>
+    const data = JSON.parse(localStorage.getItem('enrollmentData')||'{}');
+    if (data.plan) {
+      document.getElementById('niche').textContent = data.niche || 'Software Development';
+    }
+  </script>
+</body>
+</html>
+
+

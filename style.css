@@ -190,6 +190,34 @@ h2 {
   margin-top: 1.5rem;
 }
 
+/* Generic Page Styles */
+.page-header {
+  background: var(--white);
+  border-bottom: 1px solid #eee;
+}
+.page-header .container {
+  padding: 2rem 0;
+}
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(17,24,39,0.06);
+  padding: 1.2rem 1rem;
+  margin: 1rem 0;
+}
+.stack-form label { display: block; margin-bottom: 0.8rem; }
+.stack-form input, .stack-form select { margin-top: 0.3rem; }
+.feature-bullets { list-style: none; padding: 0; }
+.feature-bullets li { padding: 0.35rem 0; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+.tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.tab { border: 1px solid #e5e7eb; background: var(--white); padding: 0.5rem 0.8rem; border-radius: 999px; cursor: pointer; }
+.tab.active { background: var(--light-blue); border-color: var(--accent); }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.checklist { list-style: none; padding: 0; }
+.checklist li { padding: 0.3rem 0; }
+
 /* What You'll Learn */
 #learn {
   background: var(--white);

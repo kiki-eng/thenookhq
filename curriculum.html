@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum – thenookhq</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="container">
+      <a href="index.html#hero" class="brand"><span class="brand-mark"></span><span class="brand-name">the<span class="accent">nook</span>hq</span></a>
+      <ul class="nav-links">
+        <li><a href="onboarding.html">Onboarding</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="mentors.html">Mentors</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+        <li><a href="dashboard.html" class="btn secondary">Dashboard</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Curriculum</h1>
+      <p>Select a niche to view the roadmap and modules.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="tabs">
+      <button class="tab active" data-tab="dev">Software Development</button>
+      <button class="tab" data-tab="de">Data Engineering</button>
+      <button class="tab" data-tab="ml">Machine Learning / AI</button>
+      <button class="tab" data-tab="ds">Data Science</button>
+      <button class="tab" data-tab="cloud">DevOps / Cloud</button>
+      <button class="tab" data-tab="ux">UI/UX Design</button>
+      <button class="tab" data-tab="pm">Project Management</button>
+    </div>
+
+    <section class="tab-panel active" id="tab-dev">
+      <h2>Software Development Roadmap</h2>
+      <ul class="feature-bullets">
+        <li>HTML/CSS Foundations → JavaScript → Frontend Framework</li>
+        <li>Git/GitHub, Testing, Deployments</li>
+        <li>Capstone: Full‑stack project</li>
+      </ul>
+    </section>
+    <section class="tab-panel" id="tab-de">
+      <h2>Data Engineering Roadmap</h2>
+      <ul class="feature-bullets">
+        <li>Python, SQL, Data Warehousing</li>
+        <li>ETL/ELT, Airflow, Spark</li>
+        <li>Cloud data pipelines</li>
+      </ul>
+    </section>
+    <section class="tab-panel" id="tab-ml">
+      <h2>Machine Learning / AI Roadmap</h2>
+      <ul class="feature-bullets">
+        <li>Python, NumPy/Pandas, Scikit‑learn</li>
+        <li>ML Ops basics, model deployment</li>
+        <li>Capstone: ML project</li>
+      </ul>
+    </section>
+    <section class="tab-panel" id="tab-ds">
+      <h2>Data Science Roadmap</h2>
+      <ul class="feature-bullets">
+        <li>Statistics, Python, Visualization</li>
+        <li>EDA, storytelling, dashboards</li>
+        <li>Portfolio case studies</li>
+      </ul>
+    </section>
+    <section class="tab-panel" id="tab-cloud">
+      <h2>DevOps / Cloud Roadmap</h2>
+      <ul class="feature-bullets">
+        <li>Linux, Networking, Containers</li>
+        <li>CI/CD, IaC, Cloud providers</li>
+        <li>Monitoring & reliability</li>
+      </ul>
+    </section>
+    <section class="tab-panel" id="tab-ux">
+      <h2>UI/UX Design Roadmap</h2>
+      <ul class="feature-bullets">
+        <li>Design fundamentals, Figma</li>
+        <li>User research & testing</li>
+        <li>Portfolio case studies</li>
+      </ul>
+    </section>
+    <section class="tab-panel" id="tab-pm">
+      <h2>Project Management (Tech) Roadmap</h2>
+      <ul class="feature-bullets">
+        <li>Agile/Scrum fundamentals</li>
+        <li>Backlog, sprint planning, stakeholder comms</li>
+        <li>Practical tooling</li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const panels = document.querySelectorAll('.tab-panel');
+    tabs.forEach(btn => btn.addEventListener('click', () => {
+      tabs.forEach(b => b.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    }));
+  </script>
+</body>
+</html>
+
+
