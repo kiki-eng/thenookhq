@@ -49,11 +49,18 @@
     <div class="container">
       <h2>What You'll Learn</h2>
       <div class="learn-cards">
-        <div class="card"><i class="fa-brands fa-html5"></i><span>HTML5 & CSS3</span></div>
+        <div class="card" onclick="window.open('https://www.youtube.com/watch?v=mU6anWqZJcc', '_blank')" style="cursor: pointer;" title="Click to watch HTML/CSS tutorial video">
+          <i class="fa-brands fa-html5"></i>
+          <span>HTML5 & CSS3</span>
+          <div class="card-links">
+            <a href="https://www.youtube.com/watch?v=mU6anWqZJcc" target="_blank" onclick="event.stopPropagation()">📺 Video</a>
+            <a href="https://www.w3schools.com/html/default.asp" target="_blank" onclick="event.stopPropagation()">📄 HTML</a>
+            <a href="https://www.w3schools.com/css/default.asp" target="_blank" onclick="event.stopPropagation()">🎨 CSS</a>
+          </div>
+        </div>
         <div class="card"><i class="fa-solid fa-mobile-screen"></i><span>Responsive Design</span></div>
         <div class="card"><i class="fa-brands fa-js"></i><span>JavaScript Basics</span></div>
         <div class="card"><i class="fa-brands fa-git-alt"></i><span>Git & GitHub</span></div>
-        <div class="card"><i class="fa-solid fa-rocket"></i><span>Deploying with Netlify</span></div>
         <div class="card"><i class="fa-solid fa-toolbox"></i><span>Programming Tools & Googling</span></div>
       </div>
     </div>
