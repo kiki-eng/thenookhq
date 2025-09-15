@@ -55,7 +55,7 @@ if (enrollForm) enrollForm.addEventListener('submit', async function(e) {
       body: JSON.stringify({
         name,
         email,
-        phone: whatsapp,
+        whatsapp,
         course: 'Software Developer Bootcamp',
         paymentPlan: plan
       })

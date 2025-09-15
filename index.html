@@ -20,6 +20,7 @@
         <li><a href="#learn">Learn</a></li>
         <li><a href="curriculum.html">Curriculum</a></li>
         <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
         <li><a href="onboarding.html" class="btn primary">Join Free</a></li>
       </ul>
     </div>
@@ -92,12 +93,105 @@
 
   
 
-  <!-- Free Enrollment CTA (default) -->
+  <!-- Pricing Section -->
+  <section id="pricing">
+    <div class="container">
+      <h2>Choose Your Learning Path</h2>
+      <p>Start with our free program or jump straight into the full bootcamp experience.</p>
+      
+      <div class="pricing-boxes">
+        <div class="price-box" data-plan="free" tabindex="0">
+          <div class="price-title">Free Starter</div>
+          <div class="price">₦0</div>
+          <div class="price-note">6 weeks of basics</div>
+          <ul class="feature-bullets">
+            <li>HTML & CSS Basics</li>
+            <li>JavaScript Overview</li>
+            <li>VS Code Setup</li>
+            <li>Career Path Guidance</li>
+            <li>Community Access</li>
+          </ul>
+          <div class="btn secondary">Start Free</div>
+        </div>
+        
+        <div class="price-box highlight" data-plan="early-bird" tabindex="0">
+          <div class="price-title">Early Bird</div>
+          <div class="price">₦100,000</div>
+          <div class="price-note">Full bootcamp + mentorship</div>
+          <ul class="feature-bullets">
+            <li>Complete 6-week curriculum</li>
+            <li>2 Live Classes per Week</li>
+            <li>3 Code Review Sessions</li>
+            <li>Personal Mentorship</li>
+            <li>Final Project & Portfolio</li>
+            <li>Job Placement Support</li>
+            <li>Lifetime Access</li>
+          </ul>
+          <div class="btn primary">Enroll Now</div>
+        </div>
+        
+        <div class="price-box" data-plan="full" tabindex="0">
+          <div class="price-title">Full Price</div>
+          <div class="price">₦150,000</div>
+          <div class="price-note">Complete bootcamp experience</div>
+          <ul class="feature-bullets">
+            <li>Complete 6-week curriculum</li>
+            <li>2 Live Classes per Week</li>
+            <li>3 Code Review Sessions</li>
+            <li>Personal Mentorship</li>
+            <li>Final Project & Portfolio</li>
+            <li>Job Placement Support</li>
+            <li>Lifetime Access</li>
+          </ul>
+          <div class="btn primary">Enroll Now</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enrollment Form Section -->
   <section id="enroll">
     <div class="container">
-      <h2>Join the Free 6‑Week Starter Program</h2>
-      <p>Start learning now. No payment required. Pick a niche after the basics.</p>
-      <a href="onboarding.html" class="btn primary">Join Free Starter</a>
+      <h2>Ready to Start Your Journey?</h2>
+      <p>Fill out the form below to enroll in the paid program.</p>
+      
+      <form id="enroll-form" class="stack-form">
+        <label>Full Name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Phone Number
+          <div class="phone-group">
+            <select name="countryCode" required aria-label="Country code">
+              <option value="" disabled selected>Select code</option>
+              <option value="+1">+1 (US/Canada)</option>
+              <option value="+234">+234 (Nigeria)</option>
+              <option value="+233">+233 (Ghana)</option>
+              <option value="+254">+254 (Kenya)</option>
+              <option value="+27">+27 (South Africa)</option>
+            </select>
+            <input type="tel" name="phoneNumber" placeholder="Phone number" required>
+          </div>
+        </label>
+        <label>Payment Plan
+          <select name="plan" id="plan" required>
+            <option value="" disabled selected>Select payment plan</option>
+            <option value="early-bird">Early Bird - ₦100,000</option>
+            <option value="full">Full Price - ₦150,000</option>
+          </select>
+        </label>
+        <div class="amount-display">
+          <strong>Amount: <span id="selected-amount">₦150,000</span></strong>
+        </div>
+        <button type="submit" class="btn primary pay-btn">Proceed to Payment</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Free Enrollment CTA (alternative) -->
+  <section id="free-enroll">
+    <div class="container">
+      <h2>Prefer to Start Free?</h2>
+      <p>Join our free 6-week starter program. No payment required. Pick a niche after the basics.</p>
+      <a href="onboarding.html" class="btn secondary">Join Free Starter</a>
     </div>
   </section>
 

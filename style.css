@@ -395,6 +395,14 @@ h2 {
   margin-left: auto;
   margin-right: auto;
 }
+.amount-display {
+  background: var(--light-blue);
+  padding: 1rem;
+  border-radius: var(--radius);
+  text-align: center;
+  margin: 1rem 0;
+  font-size: 1.1rem;
+}
 .form-group {
   margin-bottom: 1.2rem;
 }
@@ -410,6 +418,12 @@ input, select {
   border: 1px solid #ccc;
   font-size: 1rem;
   font-family: inherit;
+}
+.phone-group {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 0.5rem;
+  align-items: center;
 }
 input[readonly] {
   background: #f0f0f0;
@@ -514,6 +528,7 @@ input[readonly] {
   }
 }
 @media (max-width: 600px) {
+  .phone-group { grid-template-columns: 1fr; }
   .site-nav .nav-links { display: none; }
   h1 {
     font-size: 1.5rem;
