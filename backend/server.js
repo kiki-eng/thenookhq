@@ -15,12 +15,19 @@ app.use(bodyParser.json());
 app.use(bodyParser.urlencoded({ extended: true }));
 
 mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/bootcamp', {
-  useNewUrlParser: true,
-  useUnifiedTopology: true,
+  serverSelectionTimeoutMS: 10000,
 });
 
 const db = mongoose.connection;
-db.on('error', console.error.bind(console, 'MongoDB connection error:'));
+db.on('error', (error) => {
+  console.error('MongoDB connection error:', error.message);
+});
+db.on('disconnected', () => {
+  console.warn('MongoDB disconnected. Waiting to reconnect...');
+});
+db.on('reconnected', () => {
+  console.log('MongoDB reconnected');
+});
 db.once('open', async () => {
   console.log('Connected to MongoDB');
   await seedAdminUser();
