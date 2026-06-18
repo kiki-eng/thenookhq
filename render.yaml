@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: thenookhq-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 18.20.0
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: ADMIN_EMAIL
+        value: admin@thenookhq.com
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ADMIN_NAME
+        value: Bootcamp Admin
+      - key: ADMIN_PHONE
+        value: +2340000000000
+      - key: RESEND_API_KEY
+        sync: false
+      - key: FROM_NAME
+        value: thenookhq
+      - key: FROM_EMAIL
+        value: hello@thenookhq.com
+      - key: REPLY_TO
+        value: no-reply@thenookhq.com
+      - key: SLACK_INVITE_URL
+        value: https://join.slack.com/t/thenookhq-workspace/shared_invite/zt-41cqf7441-1NK00G1EvPBHj2_ZFDJ2CA
+      - key: PAYMENT_INSTRUCTIONS
+        sync: false
