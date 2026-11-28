@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { SITE } from '../config/site';
 
 const EXPLORE_LINKS = [
   { to: '/curriculum', label: 'Curriculum' },
@@ -6,6 +7,15 @@ const EXPLORE_LINKS = [
   { to: '/mentors', label: 'Mentors' },
   { to: '/jobs', label: 'Jobs' },
 ];
+
+const { contact } = SITE;
+
+const CONTACT_LINKS = [
+  { href: contact.whatsapp, className: 'whatsapp', icon: 'fa-brands fa-whatsapp', label: 'WhatsApp' },
+  { href: contact.email && `mailto:${contact.email}`, className: 'email', icon: 'fa-solid fa-envelope', label: 'Email' },
+  { href: contact.instagram, className: 'instagram', icon: 'fa-brands fa-instagram', label: 'Instagram' },
+  { href: contact.telegram, className: 'telegram', icon: 'fa-brands fa-telegram', label: 'Telegram' },
+].filter((link) => link.href);
 
 export default function Footer() {
   return (
@@ -17,22 +27,25 @@ export default function Footer() {
           ))}
         </nav>
 
-        <h2>Contact</h2>
-        <div className="contact-links">
-          <a href="https://wa.me/14168305630" className="btn whatsapp">
-            <i className="fa-brands fa-whatsapp" /> WhatsApp
-          </a>
-          <a href="mailto:hello@yourbootcamp.com" className="btn email">
-            <i className="fa-solid fa-envelope" /> Email
-          </a>
-          <a href="https://instagram.com/yourbootcamp" className="btn instagram">
-            <i className="fa-brands fa-instagram" /> Instagram
-          </a>
-          <a href="https://t.me/yourbootcamp" className="btn telegram">
-            <i className="fa-brands fa-telegram" /> Telegram
-          </a>
-        </div>
-        <p className="copyright">&copy; 2024 thenookhq</p>
+        {CONTACT_LINKS.length > 0 && (
+          <>
+            <h2>Contact</h2>
+            <div className="contact-links">
+              {CONTACT_LINKS.map((link) => (
+                <a
+                  key={link.label}
+                  href={link.href}
+                  className={`btn ${link.className}`}
+                  target={link.className === 'email' ? undefined : '_blank'}
+                  rel="noopener noreferrer"
+                >
+                  <i className={link.icon} /> {link.label}
+                </a>
+              ))}
+            </div>
+          </>
+        )}
+        <p className="copyright">&copy; {new Date().getFullYear()} {SITE.name}</p>
       </div>
     </footer>
   );

@@ -45,7 +45,7 @@ export async function apiRequest(path, options = {}) {
     });
   } catch {
     throw new Error(
-      'Cannot reach the server. Start the backend first: cd backend && npm run dev:local'
+      'We could not reach the server. Please check your connection and try again in a moment.'
     );
   }
 
@@ -59,7 +59,7 @@ export async function apiRequest(path, options = {}) {
     }
 
     const fallback = response.status === 404
-      ? 'This action is not available. Try restarting the backend server.'
+      ? 'This action is not available right now. Please try again later.'
       : `Request failed (${response.status})`;
     throw new Error(data.message || fallback);
   }

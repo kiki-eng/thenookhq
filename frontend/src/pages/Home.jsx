@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { SITE } from '../config/site';
 
 const PROGRAMS = [
   { name: 'Frontend Development', description: 'Build modern web applications.' },
@@ -41,8 +42,8 @@ export default function Home() {
         <div className="container">
           <div className="hero-grid">
             <div className="hero-text">
-              <h1>Become a Software Developer in 6 Weeks</h1>
-              <p>No coding experience? No problem. Learn to build and launch real solutions step by step.</p>
+              <h1>Start Your Software Development Journey</h1>
+              <p>No coding experience? No problem. Learn from working engineers, build real projects, and grow a portfolio step by step.</p>
               <div className="cta-buttons">
                 {isStudent ? (
                   <>
@@ -132,6 +133,22 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      {SITE.instructor.bio && (
+        <section id="instructor">
+          <div className="container instructor-card card">
+            {SITE.instructor.photo && (
+              <img src={SITE.instructor.photo} alt={SITE.instructor.name} className="instructor-photo" />
+            )}
+            <div>
+              <h2>Meet Your Instructor</h2>
+              <h3>{SITE.instructor.name}</h3>
+              {SITE.instructor.role && <p className="instructor-role">{SITE.instructor.role}</p>}
+              <p>{SITE.instructor.bio}</p>
+            </div>
+          </div>
+        </section>
+      )}
 
       <section id="testimonial">
         <div className="container">

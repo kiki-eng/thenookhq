@@ -1018,3 +1018,12 @@ th {
   padding-top: 1.25rem;
   border-top: 1px solid #eee;
 }
+/* Instructor */
+#instructor { padding: 60px 0; }
+.instructor-card { display: flex; gap: 32px; align-items: center; }
+.instructor-photo { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.instructor-card h3 { margin: 4px 0; }
+.instructor-role { color: var(--accent); font-weight: 600; margin: 0 0 12px; }
+@media (max-width: 640px) {
+  .instructor-card { flex-direction: column; text-align: center; }
+}
