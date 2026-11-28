@@ -8,7 +8,9 @@ export function AuthProvider({ children }) {
   const navigate = useNavigate();
   const [user, setUser] = useState(() => getStoredUser());
   const [token, setToken] = useState(() => getToken());
-  const [ready, setReady] = useState(false);
+  // Render immediately for guests and for returning users we already know about;
+  // the session is re-validated in the background so a sleeping backend never blocks the page.
+  const [ready, setReady] = useState(() => !getToken() || Boolean(getStoredUser()));
 
   useEffect(() => {
     function handleSessionExpired() {
